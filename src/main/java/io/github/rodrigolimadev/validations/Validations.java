@@ -1,4 +1,4 @@
-package io.github.rodrigolimadev.controllers;
+package io.github.rodrigolimadev.validations;
 
 public class Validations {
 
@@ -16,7 +16,6 @@ public class Validations {
             return cpfLimpo;
         }
 
-
     public static String validateCNPJ(String cnpj) {
         if (cnpj == null) throw new IllegalArgumentException("CNPJ nulo");
 
@@ -28,5 +27,32 @@ public class Validations {
 
 
         return cnpjLimpo;
+    }
+
+    public static String validateName(String name) {
+        if (name == null || name.isBlank()) {
+            throw new IllegalArgumentException("O nome não existe ou está vazio. Por favor preencha o campo.");
+
+        }
+
+
+        return name;
+    }
+
+    public static String validadeEmail(String email) {
+        if (email == null || email.isBlank()) {
+            throw new IllegalArgumentException("Preencha o campo de email, por favor");
+        }
+
+        boolean emailLimpo = email.matches("^[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}$");
+
+        if(emailLimpo) {
+            return email;
+        }
+
+
+        throw new IllegalArgumentException("Email não existe ou é inválido.");
+
+
     }
 }

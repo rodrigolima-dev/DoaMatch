@@ -2,7 +2,7 @@ package io.github.rodrigolimadev.model;
 import java.util.UUID;
 
 public abstract class Donor {
-    private String id;
+    private final String id;
     private String name;
     private String email;
 
@@ -28,6 +28,10 @@ public abstract class Donor {
     public void setEmail(String email) {
         this.email = email;
     }
+
+    //abstract method to force subclasses to implement it and for the parent class to have access to the respective attribute
+    public abstract String getDocument();
+
 
     @Override
     public String toString() {
