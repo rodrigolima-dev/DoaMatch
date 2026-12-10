@@ -9,6 +9,7 @@ target/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+src/main/java/io/github/rodrigolimadev/history.md
 *.iws
 *.iml
 *.ipr
