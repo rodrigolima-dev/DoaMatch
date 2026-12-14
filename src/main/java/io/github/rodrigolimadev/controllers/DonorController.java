@@ -3,12 +3,8 @@
 package io.github.rodrigolimadev.controllers;
 
 import io.github.rodrigolimadev.model.Business;
-import io.github.rodrigolimadev.model.Donor;
 import io.github.rodrigolimadev.model.Individual;
 import io.github.rodrigolimadev.repository.DonorRepository;
-
-import java.util.ArrayList;
-import java.util.List;
 
 public class DonorController {
     private static final DonorRepository repository = new DonorRepository();

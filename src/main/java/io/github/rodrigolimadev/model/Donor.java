@@ -1,10 +1,13 @@
 package io.github.rodrigolimadev.model;
+import java.util.List;
 import java.util.UUID;
 
 public abstract class Donor {
     private final String id;
     private String name;
     private String email;
+
+    private List<Donation> donations;
 
     public Donor(String name, String email) {
         // generating a random id for the new donors.

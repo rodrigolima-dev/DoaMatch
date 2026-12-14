@@ -1,8 +1,5 @@
 package io.github.rodrigolimadev;
 
-import io.github.rodrigolimadev.model.Business;
-import io.github.rodrigolimadev.model.Donor;
-import io.github.rodrigolimadev.model.Individual;
 import io.github.rodrigolimadev.view.Menu;
 
 import java.util.Scanner;
